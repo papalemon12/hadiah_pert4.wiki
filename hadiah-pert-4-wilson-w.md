@@ -1,0 +1,13 @@
+Welcome to the hadiah_pert4 wiki!
+![Screenshot (32)](https://github.com/papalemon12/hadiah_pert4/assets/150093437/7707b973-67c0-4fbb-9e48-bc98bc214d00)
+![Screenshot (33)](https://github.com/papalemon12/hadiah_pert4/assets/150093437/9bc1b0e6-d049-47f6-88da-39e6570bf805)
+![Screenshot (34)](https://github.com/papalemon12/hadiah_pert4/assets/150093437/ad20b682-ccca-490f-9278-83d990a6773d)
+![Screenshot (35)](https://github.com/papalemon12/hadiah_pert4/assets/150093437/eefb7a03-4ab3-436d-8b12-0abfe4d998a2)
+![Screenshot (36)](https://github.com/papalemon12/hadiah_pert4/assets/150093437/3664e840-0fd1-452e-a552-94e0b36b7729)
+![Screenshot (37)](https://github.com/papalemon12/hadiah_pert4/assets/150093437/206f525b-1eec-422e-b8c3-8162ef5360da)
+![Screenshot (38)](https://github.com/papalemon12/hadiah_pert4/assets/150093437/374e5a76-3e7c-441d-b89a-815ab2962fe8)
+![Screenshot (39)](https://github.com/papalemon12/hadiah_pert4/assets/150093437/546c077c-908f-4125-a482-b176b946150e)
+![Screenshot (40)](https://github.com/papalemon12/hadiah_pert4/assets/150093437/22b26fa8-04c2-42f5-ab06-40f1a9709924)
+![Screenshot (41)](https://github.com/papalemon12/hadiah_pert4/assets/150093437/fe7c720b-4ebd-41a5-8046-0458af0e4be6)
+![Screenshot (42)](https://github.com/papalemon12/hadiah_pert4/assets/150093437/9d106ae1-7016-4dbe-98ab-d2a7733af5c5)
+![Screenshot (43)](https://github.com/papalemon12/hadiah_pert4/assets/150093437/d649b4a1-b170-4552-8fd8-44f1a25d0b4a)
